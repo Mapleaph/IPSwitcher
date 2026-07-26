@@ -1,0 +1,33 @@
+# Qt Creator / qmake
+*.pro.user
+*.pro.user.*
+.qmake.stash
+Makefile
+Makefile.*
+
+# Build output
+debug/
+release/
+dist/
+build-*/
+*.obj
+*.o
+*.res
+*.pdb
+*.ilk
+moc_*.cpp
+qrc_*.cpp
+
+# Packaged releases
+*.zip
+
+# Generated intermediate image
+assets/app-icon-chroma.png
+
+# Editor / OS files
+.vs/
+.vscode/
+.idea/
+*.user
+Thumbs.db
+.DS_Store
